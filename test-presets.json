@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 26,
- "updatedAt": "2026-11-23T23:07+05:00",
+ "revision": 27,
+ "updatedAt": "2026-11-24T19:35+05:00",
  "presets": [
   {
    "id": "test-warm-v1",
@@ -4855,6 +4855,196 @@
      "soft": 0.3
     }
    ]
+  },
+  {
+   "id": "test-polaroid-dream-v1",
+   "name": "Polaroid Dream TEST",
+   "temp": 0,
+   "tint": 0,
+   "contrast": 0.03,
+   "fade": 0,
+   "shadowsLift": 0,
+   "highlightsRoll": 0.18,
+   "shSplit": [
+    0,
+    0,
+    0
+   ],
+   "hiSplit": [
+    0,
+    0,
+    0
+   ],
+   "vibrance": 0,
+   "vibFloor": 0,
+   "saturation": 0.92,
+   "vignette": 0.04,
+   "grain": 0.05,
+   "bloom": 0.22,
+   "bloomWarm": true,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      20
+     ],
+     [
+      40,
+      40
+     ],
+     [
+      96,
+      96
+     ],
+     [
+      150,
+      158
+     ],
+     [
+      210,
+      218
+     ],
+     [
+      255,
+      244
+     ]
+    ],
+    "r": [
+     [
+      0,
+      0
+     ],
+     [
+      160,
+      164
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      255,
+      251
+     ]
+    ],
+    "b": [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      58
+     ],
+     [
+      160,
+      154
+     ],
+     [
+      255,
+      250
+     ]
+    ]
+   },
+   "hsl": {
+    "red": {
+     "hue": 2,
+     "sat": 0
+    },
+    "orange": {
+     "hue": -4,
+     "sat": 0,
+     "lum": 4
+    },
+    "yellow": {
+     "hue": -6,
+     "sat": -28
+    },
+    "green": {
+     "hue": -8,
+     "sat": -38,
+     "lum": -4
+    },
+    "aqua": {
+     "sat": -28
+    },
+    "blue": {
+     "hue": -4,
+     "sat": -30,
+     "lum": 2
+    },
+    "purple": {
+     "sat": -25
+    },
+    "magenta": {
+     "sat": -10
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "hue": -20,
+       "sat": 8
+      },
+      "red": {
+       "sat": 6
+      }
+     },
+     "sat": [
+      0.1,
+      0.55
+     ],
+     "lum": [
+      0.3,
+      1
+     ],
+     "soft": 0.3
+    },
+    {
+     "bands": {
+      "orange": {
+       "sat": 10,
+       "lum": 4
+      },
+      "yellow": {
+       "hue": -10,
+       "sat": 8
+      }
+     },
+     "sat": [
+      0.16,
+      0.6
+     ],
+     "lum": [
+      0.55,
+      1
+     ],
+     "soft": 0.35
+    }
+   ],
+   "toneZones": {
+    "shadows": {
+     "hue": 150,
+     "amount": 40
+    },
+    "midtones": {
+     "hue": 30,
+     "amount": 16
+    },
+    "highlights": {
+     "hue": 38,
+     "amount": 36
+    },
+    "balance": 10,
+    "width": 50
+   }
   }
  ]
 }
