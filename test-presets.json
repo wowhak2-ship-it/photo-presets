@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 27,
- "updatedAt": "2026-11-24T19:35+05:00",
+ "revision": 28,
+ "updatedAt": "2026-11-25T19:10+05:00",
  "presets": [
   {
    "id": "test-warm-v1",
@@ -5045,6 +5045,223 @@
     "balance": 10,
     "width": 50
    }
+  },
+  {
+   "id": "test-polaroid-dusk-v1",
+   "name": "Polaroid Dusk TEST",
+   "temp": 0,
+   "tint": 0,
+   "contrast": 0.02,
+   "fade": 0.04,
+   "shadowsLift": 0,
+   "highlightsRoll": 0.2,
+   "shSplit": [
+    0,
+    0,
+    0
+   ],
+   "hiSplit": [
+    0,
+    0,
+    0
+   ],
+   "vibrance": 0,
+   "vibFloor": 0,
+   "saturation": 0.78,
+   "vignette": 0.14,
+   "grain": 0.06,
+   "bloom": 0.09,
+   "bloomWarm": false,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      16
+     ],
+     [
+      40,
+      34
+     ],
+     [
+      96,
+      86
+     ],
+     [
+      150,
+      148
+     ],
+     [
+      210,
+      208
+     ],
+     [
+      255,
+      234
+     ]
+    ],
+    "r": [
+     [
+      0,
+      0
+     ],
+     [
+      150,
+      153
+     ],
+     [
+      220,
+      222
+     ],
+     [
+      255,
+      250
+     ]
+    ],
+    "g": [
+     [
+      0,
+      2
+     ],
+     [
+      60,
+      61
+     ],
+     [
+      160,
+      157
+     ],
+     [
+      220,
+      214
+     ],
+     [
+      255,
+      248
+     ]
+    ],
+    "b": [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      58
+     ],
+     [
+      160,
+      155
+     ],
+     [
+      220,
+      211
+     ],
+     [
+      255,
+      242
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 75,
+     "amount": 55
+    },
+    "midtones": {
+     "hue": 30,
+     "amount": 8
+    },
+    "highlights": {
+     "hue": 32,
+     "amount": 26
+    },
+    "balance": -5,
+    "width": 55
+   },
+   "hsl": {
+    "red": {
+     "sat": -8
+    },
+    "orange": {
+     "hue": -2,
+     "sat": -8,
+     "lum": 2
+    },
+    "yellow": {
+     "hue": -10,
+     "sat": -50,
+     "lum": -8
+    },
+    "green": {
+     "hue": -14,
+     "sat": -58,
+     "lum": -10
+    },
+    "aqua": {
+     "sat": -52,
+     "lum": -8
+    },
+    "blue": {
+     "hue": -8,
+     "sat": -50,
+     "lum": -8
+    },
+    "purple": {
+     "sat": -40
+    },
+    "magenta": {
+     "sat": -15
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "hue": -12,
+       "sat": 20,
+       "lum": -2
+      },
+      "red": {
+       "sat": 14
+      }
+     },
+     "sat": [
+      0.08,
+      0.55
+     ],
+     "lum": [
+      0.25,
+      1
+     ],
+     "soft": 0.3
+    },
+    {
+     "bands": {
+      "blue": {
+       "sat": 30
+      },
+      "aqua": {
+       "sat": 20
+      },
+      "red": {
+       "sat": 22,
+       "lum": -4
+      },
+      "magenta": {
+       "sat": 15
+      }
+     },
+     "sat": [
+      0.3,
+      1
+     ],
+     "lum": [
+      0.12,
+      1
+     ],
+     "soft": 0.3
+    }
+   ]
   }
  ]
 }
