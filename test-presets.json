@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 31,
- "updatedAt": "2026-12-14",
+ "revision": 32,
+ "updatedAt": "2026-12-16",
  "retiredNo": [
   1,
   2,
@@ -3538,6 +3538,1060 @@
     }
    ],
    "no": 42
+  },
+  {
+   "id": "test-ny-porcelain-v1",
+   "name": "Нежный фарфор TEST",
+   "temp": 0,
+   "contrast": 0.03,
+   "fade": 0.01,
+   "shadowsLift": 0.01,
+   "highlightsRoll": 0.14,
+   "saturation": 0.93,
+   "vibrance": 0.02,
+   "vignette": 0.1,
+   "grain": 0.02,
+   "bloom": 0.22,
+   "bloomWarm": true,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      0
+     ],
+     [
+      32,
+      20
+     ],
+     [
+      72,
+      59
+     ],
+     [
+      128,
+      128
+     ],
+     [
+      190,
+      205
+     ],
+     [
+      255,
+      254
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      210,
+      207
+     ],
+     [
+      255,
+      250
+     ]
+    ],
+    "b": [
+     [
+      0,
+      2
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      210,
+      200
+     ],
+     [
+      255,
+      239
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 155,
+     "amount": 46
+    },
+    "midtones": {
+     "hue": 20,
+     "amount": 3
+    },
+    "highlights": {
+     "hue": 36,
+     "amount": 28
+    },
+    "balance": -5,
+    "width": 55
+   },
+   "hsl": {
+    "red": {
+     "hue": -2,
+     "sat": -4
+    },
+    "orange": {
+     "hue": -14,
+     "sat": -18
+    },
+    "yellow": {
+     "hue": -16,
+     "sat": -30
+    },
+    "green": {
+     "hue": 20,
+     "sat": -12
+    },
+    "aqua": {
+     "sat": -38
+    },
+    "blue": {
+     "sat": -40
+    },
+    "purple": {
+     "sat": -32
+    },
+    "magenta": {
+     "sat": -12
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "lum": 4
+      },
+      "red": {
+       "lum": -2
+      },
+      "yellow": {
+       "lum": 2
+      },
+      "green": {
+       "lum": -28
+      },
+      "aqua": {
+       "lum": -12
+      },
+      "blue": {
+       "lum": -8
+      }
+     },
+     "sat": [
+      0.22,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.5
+    }
+   ],
+   "no": 44
+  },
+  {
+   "id": "test-ny-cream-pink-v1",
+   "name": "Кремово-розовый TEST",
+   "temp": 0,
+   "contrast": 0.04,
+   "fade": 0.01,
+   "shadowsLift": 0.05,
+   "highlightsRoll": 0.14,
+   "saturation": 0.98,
+   "vibrance": 0.04,
+   "vignette": 0.03,
+   "grain": 0.01,
+   "bloom": 0.07,
+   "bloomWarm": true,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      3
+     ],
+     [
+      40,
+      38
+     ],
+     [
+      96,
+      105
+     ],
+     [
+      150,
+      171
+     ],
+     [
+      210,
+      228
+     ],
+     [
+      255,
+      253
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      127
+     ],
+     [
+      200,
+      196
+     ],
+     [
+      255,
+      248
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1
+     ],
+     [
+      128,
+      127
+     ],
+     [
+      210,
+      202
+     ],
+     [
+      255,
+      241
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 350,
+     "amount": 5
+    },
+    "midtones": {
+     "hue": 20,
+     "amount": 3
+    },
+    "highlights": {
+     "hue": 18,
+     "amount": 20
+    },
+    "balance": 10,
+    "width": 50
+   },
+   "hsl": {
+    "red": {
+     "hue": -8,
+     "sat": 2
+    },
+    "orange": {
+     "hue": -10,
+     "sat": -12
+    },
+    "yellow": {
+     "hue": -16,
+     "sat": -24
+    },
+    "green": {
+     "hue": 0,
+     "sat": -26
+    },
+    "aqua": {
+     "sat": -34
+    },
+    "blue": {
+     "hue": 4,
+     "sat": -34
+    },
+    "purple": {
+     "hue": 10,
+     "sat": -20
+    },
+    "magenta": {
+     "hue": 8,
+     "sat": 4
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "lum": 6
+      },
+      "yellow": {
+       "lum": 6
+      },
+      "green": {
+       "lum": -4
+      },
+      "blue": {
+       "lum": 2
+      },
+      "magenta": {
+       "lum": 2
+      }
+     },
+     "sat": [
+      0.22,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.5
+    },
+    {
+     "bands": {
+      "red": {
+       "hue": -6,
+       "sat": 16,
+       "lum": -16
+      },
+      "magenta": {
+       "hue": 12,
+       "sat": 10,
+       "lum": -12
+      }
+     },
+     "sat": [
+      0.55,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.3
+    }
+   ],
+   "no": 45
+  },
+  {
+   "id": "test-ny-festive-red-v1",
+   "name": "Глубокий красный TEST",
+   "temp": 0,
+   "contrast": 0.08,
+   "fade": 0.005,
+   "shadowsLift": 0.03,
+   "highlightsRoll": 0.12,
+   "saturation": 0.87,
+   "vignette": 0.13,
+   "grain": 0.02,
+   "bloom": 0.02,
+   "bloomWarm": true,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      5
+     ],
+     [
+      40,
+      34
+     ],
+     [
+      110,
+      97
+     ],
+     [
+      180,
+      177
+     ],
+     [
+      255,
+      246
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 346,
+     "amount": 54
+    },
+    "midtones": {
+     "hue": 24,
+     "amount": 6
+    },
+    "highlights": {
+     "hue": 38,
+     "amount": 10
+    },
+    "balance": 4,
+    "width": 55
+   },
+   "hsl": {
+    "red": {
+     "hue": -4,
+     "sat": 0
+    },
+    "orange": {
+     "hue": -6,
+     "sat": -12
+    },
+    "yellow": {
+     "hue": -18,
+     "sat": -44
+    },
+    "green": {
+     "hue": 10,
+     "sat": -62
+    },
+    "aqua": {
+     "sat": -62
+    },
+    "blue": {
+     "sat": -62
+    },
+    "purple": {
+     "hue": 20,
+     "sat": -20
+    },
+    "magenta": {
+     "hue": 20,
+     "sat": 4
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "lum": 8
+      },
+      "yellow": {
+       "lum": -6
+      },
+      "green": {
+       "lum": -20
+      },
+      "aqua": {
+       "lum": -14
+      },
+      "blue": {
+       "lum": -12
+      },
+      "purple": {
+       "lum": -6
+      }
+     },
+     "sat": [
+      0.22,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.5
+    },
+    {
+     "bands": {
+      "red": {
+       "hue": -6,
+       "sat": 56,
+       "lum": -27
+      },
+      "magenta": {
+       "hue": 22,
+       "sat": 36,
+       "lum": -27
+      }
+     },
+     "sat": [
+      0.6,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.3
+    },
+    {
+     "bands": {
+      "red": {
+       "hue": 8,
+       "sat": -22
+      }
+     },
+     "sat": [
+      0.1,
+      0.5
+     ],
+     "lum": [
+      0.3,
+      1
+     ],
+     "soft": 0.4
+    }
+   ],
+   "no": 46
+  },
+  {
+   "id": "test-ny-retro-soft-v1",
+   "name": "Ретро-кино мягкий TEST",
+   "temp": 2,
+   "contrast": 0.04,
+   "fade": 0.03,
+   "shadowsLift": 0.03,
+   "highlightsRoll": 0.26,
+   "saturation": 0.95,
+   "vibrance": 0.02,
+   "vignette": 0.16,
+   "grain": 0.07,
+   "bloom": 0.28,
+   "bloomWarm": true,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      9
+     ],
+     [
+      48,
+      40
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      200,
+      200
+     ],
+     [
+      255,
+      238
+     ]
+    ],
+    "r": [
+     [
+      0,
+      3
+     ],
+     [
+      128,
+      133
+     ],
+     [
+      255,
+      255
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      210,
+      204
+     ],
+     [
+      255,
+      246
+     ]
+    ],
+    "b": [
+     [
+      0,
+      5
+     ],
+     [
+      128,
+      124
+     ],
+     [
+      210,
+      197
+     ],
+     [
+      255,
+      236
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 8,
+     "amount": 14
+    },
+    "midtones": {
+     "hue": 20,
+     "amount": 6
+    },
+    "highlights": {
+     "hue": 28,
+     "amount": 16
+    },
+    "balance": 0,
+    "width": 65
+   },
+   "hsl": {
+    "red": {
+     "hue": 0,
+     "sat": 8
+    },
+    "orange": {
+     "hue": -14,
+     "sat": -28
+    },
+    "yellow": {
+     "hue": -18,
+     "sat": -18
+    },
+    "green": {
+     "hue": 12,
+     "sat": -26
+    },
+    "aqua": {
+     "sat": -44
+    },
+    "blue": {
+     "sat": -48
+    },
+    "purple": {
+     "sat": -32
+    },
+    "magenta": {
+     "sat": -8
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "red": {
+       "lum": -6
+      },
+      "orange": {
+       "lum": 4
+      },
+      "green": {
+       "lum": -16
+      },
+      "aqua": {
+       "lum": -10
+      },
+      "blue": {
+       "lum": -12
+      }
+     },
+     "sat": [
+      0.22,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.5
+    }
+   ],
+   "no": 47
+  },
+  {
+   "id": "test-ny-retro-rich-v1",
+   "name": "Ретро насыщенный TEST",
+   "temp": 0,
+   "contrast": 0.1,
+   "fade": 0.01,
+   "shadowsLift": 0.02,
+   "highlightsRoll": 0.22,
+   "saturation": 1.06,
+   "vibrance": 0.04,
+   "vignette": 0.13,
+   "grain": 0.08,
+   "bloom": 0.07,
+   "bloomWarm": true,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      4
+     ],
+     [
+      36,
+      28
+     ],
+     [
+      90,
+      81
+     ],
+     [
+      160,
+      164
+     ],
+     [
+      215,
+      221
+     ],
+     [
+      255,
+      244
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      125
+     ],
+     [
+      210,
+      205
+     ],
+     [
+      255,
+      247
+     ]
+    ],
+    "b": [
+     [
+      0,
+      3
+     ],
+     [
+      60,
+      58
+     ],
+     [
+      128,
+      122
+     ],
+     [
+      210,
+      197
+     ],
+     [
+      255,
+      233
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 100,
+     "amount": 8
+    },
+    "midtones": {
+     "hue": 24,
+     "amount": 5
+    },
+    "highlights": {
+     "hue": 36,
+     "amount": 20
+    },
+    "balance": 0,
+    "width": 50
+   },
+   "hsl": {
+    "red": {
+     "hue": 2,
+     "sat": 12
+    },
+    "orange": {
+     "hue": -12,
+     "sat": -4
+    },
+    "yellow": {
+     "hue": -14,
+     "sat": 14
+    },
+    "green": {
+     "hue": 12,
+     "sat": 22
+    },
+    "aqua": {
+     "hue": -14,
+     "sat": -20
+    },
+    "blue": {
+     "hue": -16,
+     "sat": -38
+    },
+    "purple": {
+     "sat": -30
+    },
+    "magenta": {
+     "hue": 16,
+     "sat": 2
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "lum": 3
+      },
+      "yellow": {
+       "lum": -2
+      },
+      "green": {
+       "lum": -24
+      },
+      "aqua": {
+       "lum": -16
+      },
+      "blue": {
+       "lum": -14
+      }
+     },
+     "sat": [
+      0.22,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.5
+    },
+    {
+     "bands": {
+      "red": {
+       "hue": -2,
+       "sat": 16,
+       "lum": -20
+      },
+      "magenta": {
+       "hue": 14,
+       "sat": 8,
+       "lum": -18
+      }
+     },
+     "sat": [
+      0.6,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.3
+    },
+    {
+     "bands": {
+      "orange": {
+       "hue": -10,
+       "sat": -24
+      },
+      "red": {
+       "hue": 2,
+       "sat": -18
+      }
+     },
+     "sat": [
+      0.12,
+      0.55
+     ],
+     "lum": [
+      0.3,
+      1
+     ],
+     "soft": 0.4
+    }
+   ],
+   "no": 48
+  },
+  {
+   "id": "test-ny-mandarins-v1",
+   "name": "Зимние мандарины TEST",
+   "temp": 0,
+   "contrast": 0.11,
+   "fade": 0,
+   "shadowsLift": 0.03,
+   "highlightsRoll": 0.14,
+   "saturation": 0.9,
+   "vibrance": 0,
+   "vignette": 0.07,
+   "grain": 0.03,
+   "bloom": 0.03,
+   "bloomWarm": false,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      4
+     ],
+     [
+      48,
+      42
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      200,
+      210
+     ],
+     [
+      255,
+      252
+     ]
+    ],
+    "b": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      128
+     ],
+     [
+      255,
+      255
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 52,
+     "amount": 28
+    },
+    "midtones": {
+     "hue": 0,
+     "amount": 0
+    },
+    "highlights": {
+     "hue": 225,
+     "amount": 22
+    },
+    "balance": 0,
+    "width": 50
+   },
+   "hsl": {
+    "red": {
+     "hue": 2,
+     "sat": 6
+    },
+    "orange": {
+     "hue": -8,
+     "sat": -2
+    },
+    "yellow": {
+     "hue": -18,
+     "sat": -10
+    },
+    "green": {
+     "hue": 2,
+     "sat": -28
+    },
+    "aqua": {
+     "hue": -20,
+     "sat": -52
+    },
+    "blue": {
+     "hue": -12,
+     "sat": -54
+    },
+    "purple": {
+     "sat": -44
+    },
+    "magenta": {
+     "sat": -26
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "lum": 3
+      },
+      "yellow": {
+       "lum": -4
+      },
+      "green": {
+       "lum": -24
+      },
+      "aqua": {
+       "lum": -12
+      },
+      "blue": {
+       "lum": -8
+      }
+     },
+     "sat": [
+      0.22,
+      1
+     ],
+     "lum": [
+      0,
+      1
+     ],
+     "soft": 0.5
+    },
+    {
+     "bands": {
+      "orange": {
+       "hue": 2,
+       "sat": 44,
+       "lum": 4
+      },
+      "yellow": {
+       "hue": -18,
+       "sat": 24
+      }
+     },
+     "sat": [
+      0.62,
+      1
+     ],
+     "lum": [
+      0.3,
+      1
+     ],
+     "soft": 0.3
+    },
+    {
+     "bands": {
+      "orange": {
+       "hue": -2,
+       "sat": 40,
+       "lum": -6
+      },
+      "yellow": {
+       "hue": -18,
+       "sat": 28,
+       "lum": -6
+      },
+      "red": {
+       "sat": 16
+      }
+     },
+     "sat": [
+      0.14,
+      0.7
+     ],
+     "lum": [
+      0,
+      0.36
+     ],
+     "soft": 0.3
+    }
+   ],
+   "no": 49
   }
  ]
 }
