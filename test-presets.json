@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "revision": 35,
- "updatedAt": "2026-12-21",
+ "revision": 36,
+ "updatedAt": "2026-12-22",
  "retiredNo": [
   1,
   2,
@@ -2055,6 +2055,1094 @@
     }
    ],
    "no": 42
+  },
+  {
+   "id": "test-rt-vintage-glamour-v2",
+   "name": "Vintage Glamour TEST",
+   "contrast": 0.09,
+   "fade": 0.01,
+   "highlightsRoll": 0.3,
+   "saturation": 0.98,
+   "vibrance": 0,
+   "vignette": 0.12,
+   "grain": 0.14,
+   "bloom": 0.07,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      12
+     ],
+     [
+      38,
+      29
+     ],
+     [
+      100,
+      88
+     ],
+     [
+      170,
+      158
+     ],
+     [
+      220,
+      197
+     ],
+     [
+      255,
+      220
+     ]
+    ],
+    "b": [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      54
+     ],
+     [
+      128,
+      124
+     ],
+     [
+      255,
+      248
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 10,
+     "amount": 60
+    },
+    "midtones": {
+     "hue": 22,
+     "amount": 6
+    },
+    "highlights": {
+     "hue": 24,
+     "amount": 12
+    },
+    "balance": 12,
+    "width": 45
+   },
+   "hsl": {
+    "red": {
+     "hue": -20,
+     "sat": 14
+    },
+    "orange": {
+     "hue": -6,
+     "sat": -6
+    },
+    "yellow": {
+     "hue": -20,
+     "sat": -10
+    },
+    "green": {
+     "hue": 44,
+     "sat": 8
+    },
+    "aqua": {
+     "hue": -26,
+     "sat": 22
+    },
+    "blue": {
+     "hue": 24,
+     "sat": -14
+    },
+    "purple": {
+     "hue": 10,
+     "sat": 30
+    },
+    "magenta": {
+     "hue": 2,
+     "sat": 24
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "red": {
+       "lum": -14
+      },
+      "green": {
+       "lum": -14
+      },
+      "aqua": {
+       "lum": -10
+      },
+      "blue": {
+       "lum": -14
+      },
+      "purple": {
+       "lum": -10
+      },
+      "magenta": {
+       "lum": -14
+      }
+     },
+     "sat": [
+      0.35,
+      1
+     ],
+     "soft": 0.4
+    },
+    {
+     "bands": {
+      "orange": {
+       "hue": 0,
+       "sat": -14
+      },
+      "yellow": {
+       "hue": -20,
+       "sat": -16
+      },
+      "red": {
+       "hue": 14,
+       "sat": -26
+      }
+     },
+     "sat": [
+      0.12,
+      0.75
+     ],
+     "lum": [
+      0.1,
+      1
+     ],
+     "soft": 0.4
+    }
+   ],
+   "no": 50
+  },
+  {
+   "id": "test-rt-california-70s-v2",
+   "name": "California 70s TEST",
+   "temp": 3,
+   "contrast": 0.12,
+   "fade": 0.035,
+   "shadowsLift": 0.05,
+   "highlightsRoll": 0.12,
+   "saturation": 1.14,
+   "vignette": 0.06,
+   "grain": 0.18,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      22
+     ],
+     [
+      48,
+      60
+     ],
+     [
+      120,
+      134
+     ],
+     [
+      190,
+      206
+     ],
+     [
+      255,
+      246
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      200,
+      196
+     ],
+     [
+      255,
+      249
+     ]
+    ],
+    "b": [
+     [
+      0,
+      0
+     ],
+     [
+      70,
+      66
+     ],
+     [
+      128,
+      119
+     ],
+     [
+      200,
+      188
+     ],
+     [
+      255,
+      240
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 40,
+     "amount": 26
+    },
+    "midtones": {
+     "hue": 26,
+     "amount": 10
+    },
+    "highlights": {
+     "hue": 34,
+     "amount": 5
+    },
+    "balance": 0,
+    "width": 55
+   },
+   "hsl": {
+    "red": {
+     "hue": 16,
+     "sat": 16
+    },
+    "orange": {
+     "hue": 2,
+     "sat": 12
+    },
+    "yellow": {
+     "hue": -26,
+     "sat": 30
+    },
+    "green": {
+     "hue": -52,
+     "sat": -6
+    },
+    "aqua": {
+     "hue": -4,
+     "sat": -8
+    },
+    "blue": {
+     "hue": -44,
+     "sat": -34
+    },
+    "purple": {
+     "sat": -20
+    },
+    "magenta": {
+     "hue": 14,
+     "sat": -10
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "hue": -10,
+       "sat": -40
+      },
+      "yellow": {
+       "hue": -24,
+       "sat": -36
+      }
+     },
+     "sat": [
+      0.12,
+      0.75
+     ],
+     "lum": [
+      0.1,
+      1
+     ],
+     "soft": 0.4
+    }
+   ],
+   "vibrance": 0.04,
+   "no": 51
+  },
+  {
+   "id": "test-rt-pastel-retro-v1",
+   "name": "Pastel Retro TEST",
+   "contrast": -0.02,
+   "fade": 0.0,
+   "shadowsLift": 0.12,
+   "highlightsRoll": 0.1,
+   "saturation": 0.98,
+   "vibrance": 0.1,
+   "grain": 0.05,
+   "bloom": 0.02,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      5
+     ],
+     [
+      44,
+      58
+     ],
+     [
+      110,
+      140
+     ],
+     [
+      180,
+      210
+     ],
+     [
+      255,
+      254
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 14,
+     "amount": 10
+    },
+    "midtones": {
+     "hue": 12,
+     "amount": 6
+    },
+    "highlights": {
+     "hue": 30,
+     "amount": 4
+    },
+    "balance": 0,
+    "width": 50
+   },
+   "hsl": {
+    "red": {
+     "hue": 6,
+     "sat": -6
+    },
+    "orange": {
+     "hue": -8,
+     "sat": -22
+    },
+    "yellow": {
+     "hue": -10,
+     "sat": -30
+    },
+    "green": {
+     "hue": 56,
+     "sat": -28
+    },
+    "aqua": {
+     "hue": -20,
+     "sat": 0
+    },
+    "blue": {
+     "hue": -40,
+     "sat": -40
+    },
+    "purple": {
+     "sat": -20
+    },
+    "magenta": {
+     "hue": 14,
+     "sat": -10
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "red": {
+       "lum": 12
+      },
+      "green": {
+       "lum": 18
+      },
+      "aqua": {
+       "lum": 14
+      },
+      "blue": {
+       "lum": 18
+      },
+      "purple": {
+       "lum": 14
+      },
+      "magenta": {
+       "lum": 12
+      },
+      "yellow": {
+       "hue": 10,
+       "lum": 10
+      }
+     },
+     "sat": [
+      0.25,
+      1
+     ],
+     "soft": 0.4
+    }
+   ],
+   "no": 52
+  },
+  {
+   "id": "test-rt-retro-home-v2",
+   "name": "Retro Home TEST",
+   "contrast": 0.06,
+   "fade": 0.015,
+   "shadowsLift": 0.03,
+   "highlightsRoll": 0.2,
+   "saturation": 0.92,
+   "vignette": 0.1,
+   "grain": 0.13,
+   "bloom": 0.18,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      4
+     ],
+     [
+      38,
+      24
+     ],
+     [
+      100,
+      86
+     ],
+     [
+      170,
+      170
+     ],
+     [
+      220,
+      224
+     ],
+     [
+      255,
+      247
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      210,
+      205
+     ],
+     [
+      255,
+      248
+     ]
+    ],
+    "b": [
+     [
+      0,
+      0
+     ],
+     [
+      80,
+      80
+     ],
+     [
+      160,
+      152
+     ],
+     [
+      220,
+      198
+     ],
+     [
+      255,
+      222
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 350,
+     "amount": 12
+    },
+    "midtones": {
+     "hue": 14,
+     "amount": 5
+    },
+    "highlights": {
+     "hue": 36,
+     "amount": 40
+    },
+    "balance": -14,
+    "width": 38
+   },
+   "hsl": {
+    "red": {
+     "hue": 14,
+     "sat": -14
+    },
+    "orange": {
+     "hue": -6,
+     "sat": -4
+    },
+    "yellow": {
+     "hue": -14,
+     "sat": -14
+    },
+    "green": {
+     "hue": 64,
+     "sat": -24
+    },
+    "aqua": {
+     "hue": -42,
+     "sat": -12
+    },
+    "blue": {
+     "hue": -74,
+     "sat": -48
+    },
+    "purple": {
+     "sat": -30
+    },
+    "magenta": {
+     "hue": 38,
+     "sat": -6
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "hue": -4,
+       "sat": -16
+      },
+      "yellow": {
+       "hue": -16,
+       "sat": -22
+      },
+      "red": {
+       "hue": -6,
+       "sat": 6
+      }
+     },
+     "sat": [
+      0.12,
+      0.75
+     ],
+     "lum": [
+      0.1,
+      1
+     ],
+     "soft": 0.4
+    },
+    {
+     "bands": {
+      "red": {
+       "lum": 14
+      },
+      "magenta": {
+       "lum": 14
+      },
+      "green": {
+       "lum": 12
+      },
+      "aqua": {
+       "lum": 12
+      },
+      "blue": {
+       "lum": 12
+      }
+     },
+     "sat": [
+      0.35,
+      1
+     ],
+     "soft": 0.4
+    }
+   ],
+   "no": 53
+  },
+  {
+   "id": "test-rt-disco-night-v2",
+   "name": "Disco Night TEST",
+   "temp": 2,
+   "contrast": 0.12,
+   "fade": 0.01,
+   "shadowsLift": 0.07,
+   "highlightsRoll": 0.24,
+   "saturation": 1.12,
+   "vignette": 0.12,
+   "grain": 0.24,
+   "bloom": 0.22,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      15
+     ],
+     [
+      36,
+      36
+     ],
+     [
+      100,
+      92
+     ],
+     [
+      170,
+      172
+     ],
+     [
+      220,
+      218
+     ],
+     [
+      255,
+      240
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      210,
+      206
+     ],
+     [
+      255,
+      249
+     ]
+    ],
+    "b": [
+     [
+      0,
+      2
+     ],
+     [
+      128,
+      124
+     ],
+     [
+      210,
+      198
+     ],
+     [
+      255,
+      234
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 344,
+     "amount": 32
+    },
+    "midtones": {
+     "hue": 352,
+     "amount": 5
+    },
+    "highlights": {
+     "hue": 38,
+     "amount": 18
+    },
+    "balance": 0,
+    "width": 45
+   },
+   "hsl": {
+    "red": {
+     "hue": -20,
+     "sat": 20
+    },
+    "orange": {
+     "hue": -4,
+     "sat": 0
+    },
+    "yellow": {
+     "hue": -20,
+     "sat": 20
+    },
+    "green": {
+     "hue": -20,
+     "sat": -54
+    },
+    "aqua": {
+     "hue": 0,
+     "sat": -56
+    },
+    "blue": {
+     "hue": 10,
+     "sat": -56
+    },
+    "purple": {
+     "hue": 14,
+     "sat": -6
+    },
+    "magenta": {
+     "hue": 4,
+     "sat": 26
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "hue": 8,
+       "sat": -32
+      },
+      "yellow": {
+       "hue": -10,
+       "sat": -20
+      },
+      "red": {
+       "hue": 22,
+       "sat": -34
+      }
+     },
+     "sat": [
+      0.12,
+      0.75
+     ],
+     "lum": [
+      0.1,
+      1
+     ],
+     "soft": 0.4
+    },
+    {
+     "bands": {
+      "orange": {
+       "hue": -18,
+       "sat": 12
+      },
+      "red": {
+       "hue": -14,
+       "sat": 12
+      }
+     },
+     "sat": [
+      0.82,
+      1
+     ],
+     "soft": 0.3
+    }
+   ],
+   "no": 54
+  },
+  {
+   "id": "test-rt-orange-pop-v2",
+   "name": "Orange Pop TEST",
+   "contrast": 0.12,
+   "fade": 0.01,
+   "highlightsRoll": 0.14,
+   "saturation": 1.1,
+   "vibrance": 0.06,
+   "grain": 0.16,
+   "vignette": 0.04,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      25
+     ],
+     [
+      40,
+      42
+     ],
+     [
+      110,
+      117
+     ],
+     [
+      180,
+      195
+     ],
+     [
+      255,
+      239
+     ]
+    ],
+    "g": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      126
+     ],
+     [
+      210,
+      205
+     ],
+     [
+      255,
+      248
+     ]
+    ],
+    "b": [
+     [
+      0,
+      0
+     ],
+     [
+      128,
+      117
+     ],
+     [
+      210,
+      192
+     ],
+     [
+      255,
+      232
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 46,
+     "amount": 16
+    },
+    "midtones": {
+     "hue": 34,
+     "amount": 7
+    },
+    "highlights": {
+     "hue": 40,
+     "amount": 10
+    },
+    "balance": 0,
+    "width": 50
+   },
+   "hsl": {
+    "red": {
+     "hue": 14,
+     "sat": 22
+    },
+    "orange": {
+     "hue": 0,
+     "sat": 2
+    },
+    "yellow": {
+     "hue": -20,
+     "sat": 24
+    },
+    "green": {
+     "hue": -20,
+     "sat": -10
+    },
+    "aqua": {
+     "hue": -16,
+     "sat": 8
+    },
+    "blue": {
+     "hue": -44,
+     "sat": -22
+    },
+    "magenta": {
+     "hue": 34,
+     "sat": 6
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "hue": -14,
+       "sat": -42
+      },
+      "yellow": {
+       "hue": -30,
+       "sat": -28
+      },
+      "red": {
+       "hue": 0,
+       "sat": -10
+      }
+     },
+     "sat": [
+      0.12,
+      0.75
+     ],
+     "lum": [
+      0.1,
+      1
+     ],
+     "soft": 0.4
+    },
+    {
+     "bands": {
+      "orange": {
+       "sat": 14
+      },
+      "red": {
+       "hue": 4,
+       "sat": 8
+      }
+     },
+     "sat": [
+      0.75,
+      1
+     ],
+     "soft": 0.3
+    }
+   ],
+   "no": 55
+  },
+  {
+   "id": "test-rt-fashion-pop-v2",
+   "name": "Fashion Pop TEST",
+   "contrast": 0.15,
+   "fade": 0.02,
+   "highlightsRoll": 0.18,
+   "saturation": 1.08,
+   "vibrance": 0.16,
+   "grain": 0.25,
+   "curve": {
+    "rgb": [
+     [
+      0,
+      31
+     ],
+     [
+      44,
+      43
+     ],
+     [
+      110,
+      110
+     ],
+     [
+      190,
+      200
+     ],
+     [
+      255,
+      231
+     ]
+    ],
+    "b": [
+     [
+      0,
+      2
+     ],
+     [
+      128,
+      128
+     ],
+     [
+      255,
+      255
+     ]
+    ]
+   },
+   "toneZones": {
+    "shadows": {
+     "hue": 290,
+     "amount": 12
+    },
+    "midtones": {
+     "hue": 330,
+     "amount": 3
+    },
+    "highlights": {
+     "hue": 60,
+     "amount": 3
+    },
+    "balance": 0,
+    "width": 45
+   },
+   "hsl": {
+    "red": {
+     "hue": -10,
+     "sat": 12
+    },
+    "orange": {
+     "hue": 0,
+     "sat": -8
+    },
+    "yellow": {
+     "hue": -14,
+     "sat": 8
+    },
+    "green": {
+     "hue": 30,
+     "sat": -8
+    },
+    "aqua": {
+     "hue": -4,
+     "sat": 34
+    },
+    "blue": {
+     "hue": -18,
+     "sat": -22
+    },
+    "purple": {
+     "hue": 26,
+     "sat": 30
+    },
+    "magenta": {
+     "hue": -4,
+     "sat": 34
+    }
+   },
+   "hslZones": [
+    {
+     "bands": {
+      "orange": {
+       "hue": 2,
+       "sat": -26
+      },
+      "yellow": {
+       "hue": -26,
+       "sat": -26
+      },
+      "red": {
+       "hue": 20,
+       "sat": -32
+      }
+     },
+     "sat": [
+      0.12,
+      0.75
+     ],
+     "lum": [
+      0.1,
+      1
+     ],
+     "soft": 0.4
+    },
+    {
+     "bands": {
+      "red": {
+       "hue": -22,
+       "sat": 14
+      },
+      "magenta": {
+       "sat": 12
+      }
+     },
+     "sat": [
+      0.7,
+      1
+     ],
+     "soft": 0.3
+    }
+   ],
+   "no": 56
   }
  ]
 }
